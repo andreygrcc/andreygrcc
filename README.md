@@ -53,7 +53,7 @@ Projetos de back-end com foco em APIs REST, validação de dados e arquitetura s
 ### 📫 Contato
 
 <p>
-  <a href="mailto:andreygiovannircc@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:contato@andreycastilho.dev"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://www.linkedin.com/in/andrey-castilho"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
 
